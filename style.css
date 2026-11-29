@@ -44,6 +44,9 @@ p { margin: 0 0 1em; }
 .btn-plein:hover { background: #f0b04f; }
 .btn-contour { border-color: rgba(255, 255, 255, .4); color: #fff; }
 .btn-contour:hover { background: rgba(255, 255, 255, .08); }
+.btn-clair { border-color: var(--bord); color: var(--foret); background: #fff; }
+.btn-clair:hover { border-color: var(--vert); }
+.cta-duo { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn-petit { padding: .55em 1.1em; }
 
 /* ---------- En-tête ---------- */
